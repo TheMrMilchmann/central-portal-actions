@@ -30,7 +30,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@actions/core", "npm:3.0.1"],\
           ["@types/node", "npm:24.19.5"],\
-          ["@vercel/ncc", "npm:0.45.0"],\
+          ["@vercel/ncc", "npm:0.45.1"],\
           ["central-portal-actions", "workspace:."],\
           ["node-fetch", "npm:3.3.2"],\
           ["openapi-fetch", "npm:0.17.0"],\
@@ -441,10 +441,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@vercel/ncc", [\
-      ["npm:0.45.0", {\
-        "packageLocation": "./.yarn/cache/@vercel-ncc-npm-0.45.0-328e44c841-51f6be140d.zip/node_modules/@vercel/ncc/",\
+      ["npm:0.45.1", {\
+        "packageLocation": "./.yarn/cache/@vercel-ncc-npm-0.45.1-793af4b9cb-ac5c07463c.zip/node_modules/@vercel/ncc/",\
         "packageDependencies": [\
-          ["@vercel/ncc", "npm:0.45.0"],\
+          ["@vercel/ncc", "npm:0.45.1"],\
           ["node-gyp", "npm:13.1.0"]\
         ],\
         "linkType": "HARD"\
@@ -647,7 +647,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@actions/core", "npm:3.0.1"],\
           ["@types/node", "npm:24.19.5"],\
-          ["@vercel/ncc", "npm:0.45.0"],\
+          ["@vercel/ncc", "npm:0.45.1"],\
           ["central-portal-actions", "workspace:."],\
           ["node-fetch", "npm:3.3.2"],\
           ["openapi-fetch", "npm:0.17.0"],\
